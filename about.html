@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BIKERZZ|ABOUT</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" 
+        rel="stylesheet" 
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" 
+        crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</head>
+<body>
+    <!-- nav bar starts -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary" data-bs-theme="dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">BIKER<span class="text-danger">ZZ</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact Us</a>
+                    </li>
+                    <li class="nav-item">
+                       <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+        <!-- nav bar ends -->
+    <div class="container mt-4">
+        <h2>About <span class="text-danger">Us</span></h2>
+        <p>We are passionate riders and technologists dedicated to redefining how bikers plan their journeys. Our platform combines intelligent route optimization with real-world riding insights to help you travel smarter, safer, and farther. Whether it’s a weekend escape or a cross-country expedition, we exist to turn every ride into a well-planned adventure—so you can focus on the road ahead and the freedom it brings.</p>
+        <div class="row mt-4">
+            <div class="col-4">
+                <img src="https://th.bing.com/th/id/OIP.nSJGJi6kNpHyf3diHv48ogHaHa?w=182&h=182&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1" alt="rider" class="img-fluid">
+            </div>
+            <div class="col-8">
+                <p>A comprehensive trip-planning platform designed for bikers, offering curated trip ideas, diverse riding terrains, and intelligently optimized routes. Riders can explore highways, mountain roads, coastal stretches, and offbeat trails while seamlessly discovering scenic viewpoints, fuel stops, and essential amenities along the way. By combining inspiration with precision planning, every journey—whether a relaxed escape or a challenging terrain ride—is transformed into a smooth, well-prepared, and unforgettable adventure.</p>
+            </div>
+        </div>  
+        <div class="row mt-4">
+            <div class="col-8">
+                <!-- tabel starts -->
+                    <table class="table table-bordered table-striped table-dark">
+                        <tr>
+                            <th class="text-danger">S.NO</th>
+                            <th class="text-danger">PLACE</th>
+                            <th class="text-danger">ADDRESS</th>
+                        </tr>
+                        <tr>
+                            <td>1</td>
+                            <td>Chennai</td>
+                            <td>123 Biker St, Cycle City, India</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Bangalore</td>
+                            <td>456 Rider Ave, Moto Town, India</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Mumbai</td>
+                            <td>789 Cycle Rd, Bike City, India</td>
+                        </tr>
+                    </table>
+            </div>
+            <div class="col-4 bg-light">
+                <label for="range4" class="form-label">RATINGS</label>
+<input type="range" class="form-range" min="0" max="5" value="0" id="range4">
+<output for="range4" id="rangeValue" aria-hidden="true"></output>
+
+<script>
+  // This is an example script, please modify as needed
+  const rangeInput = document.getElementById('range4');
+  const rangeOutput = document.getElementById('rangeValue');
+
+  // Set initial value
+  rangeOutput.textContent = rangeInput.value;
+
+  rangeInput.addEventListener('input', function() {
+    rangeOutput.textContent = this.value;
+  });
+</script>
+<br>
+<br>
+<button type="submit" class="btn btn-danger">Submit</button>
+            </div>
+        </div>
+        <!-- tabel ends -->
+        <!-- accordion starts -->
+    <div class="accordion accordion-flush" id="accordionFlushExample">
+        <h2>QUEST<span class="text-danger">IONS</span></h2>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+        What kind of trip ideas and routes are available?
+      </button>
+    </h2>
+    <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">The platform offers curated trip ideas ranging from scenic leisure rides to challenging terrain-based adventures. Riders can explore highways, mountain passes, coastal roads, and offbeat trails, all designed to match different riding styles and experience levels.</div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+        How does route optimization help during long rides?
+      </button>
+    </h2>
+    <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">Route optimization ensures efficient navigation by considering distance, terrain type, fuel stops, and rest points. This helps reduce uncertainty on the road and allows riders to focus on enjoying the journey rather than managing logistics.</div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+        Is the platform suitable for both short rides and long-distance tours?
+      </button>
+    </h2>
+    <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">Yes, it supports everything from quick weekend escapes to extended multi-day expeditions. The planning tools adapt to trip length and terrain, making each journey smooth, well-prepared, and enjoyable.</div>
+    </div>
+  </div>
+</div>
+        <!-- accordion ends -->
+    </div>
+        <!-- footer starts -->
+     <footer class="bg-dark text-white mt-4 pt-4">
+        <div class="container">
+            <div class="row">
+                <div class="col">
+                    <h5 class="text-center">About BIKERZZ</h5>
+                    <p>Your ultimate biking companion for planning unforgettable road trips.</p>
+                </div>
+                <div class="col">
+                    <h5 class="text-center">Contact Us</h5>
+                    <p>Email:bikerzz@gmail.com</p>
+                    <p>Phone: +123-456-7890</p>
+                    <p>Address: 123 Biker St, Cycle City, India</p>
+                </div>
+                <div class="col">
+                    <h5 class="text-center">Follow Us</h5>
+                    <p>Social media links here</p>
+                </div>
+            </div>
+            <hr>
+            <div class="row">
+                <div class="col text-center mt-3">
+                    <p>&copy; 2025 BIKERZZ | All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+     </footer>
+    <!-- footer ends -->
+</body>
+</html>
